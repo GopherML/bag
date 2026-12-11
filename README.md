@@ -1,10 +1,21 @@
-# Bag [![GoDoc](https://godoc.org/github.com/GopherML/bag?status.svg)](https://godoc.org/github.com/GopherML/bag) ![Status](https://img.shields.io/badge/status-stable-brightgreen.svg) [![Go Report Card](https://goreportcard.com/badge/github.com/GopherML/bag)](https://goreportcard.com/report/github.com/GopherML/bag) ![Go Test Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)
-<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-4-orange.svg?style=flat-square)](#contributors-)
-<!-- ALL-CONTRIBUTORS-BADGE:END -->
-**Bag** is a powerful yet user-friendly `bag of words` (`BoW`) implementation written in Go, leveraging a Naive Bayes classifier for efficient text analysis. It functions both as a library that can be seamlessly integrated into Go code and as an accessible command line tool. This dual functionality allows users to leverage bag of words capabilities directly from the command line, making it accessible from any programming language. The implementation supports a file format that facilitates using bag of words functionality as code, designed for ease of use and flexible integration in various environments.
+# Bag &emsp; [![GoDoc][GoDoc Badge]][GoDoc URL] [![Coverage][Coverage Badge]][Coverage URL] [![CI][CI Badge]][CI URL] [![Contributors][Contributors Badge]][Contributors URL] [![Go Version][Go Version Badge]][Go Version URL] [![MIT licensed][License Badge]][License URL]
 
-![billboard](https://github.com/GopherML/bag/blob/main/bag-billboard.png?raw=true "Bag billboard")
+[GoDoc Badge]: https://pkg.go.dev/badge/github.com/GopherML/bag
+[GoDoc URL]: https://pkg.go.dev/github.com/GopherML/bag
+[Coverage Badge]: https://codecov.io/gh/GopherML/bag/branch/main/graph/badge.svg
+[Coverage URL]: https://codecov.io/gh/GopherML/bag
+[CI Badge]: https://github.com/GopherML/bag/actions/workflows/ci.yml/badge.svg
+[CI URL]: https://github.com/GopherML/bag/actions/workflows/ci.yml
+[Contributors Badge]: https://img.shields.io/badge/all_contributors-4-orange.svg
+[Contributors URL]: #contributors-
+[Go Version Badge]: https://img.shields.io/badge/Go-1.27.3+-00ADD8?logo=go&logoColor=white
+[Go Version URL]: go.mod
+[License Badge]: https://img.shields.io/badge/license-MIT-blue.svg
+[License URL]: LICENSE
+
+![Bag billboard](billboard.webp)
+
+**Bag** is a powerful yet user-friendly `bag of words` (`BoW`) implementation written in Go, leveraging a Naive Bayes classifier for efficient text analysis. It functions both as a library that can be seamlessly integrated into Go code and as an accessible command line tool. This dual functionality allows users to leverage bag of words capabilities directly from the command line, making it accessible from any programming language. The implementation supports a file format that facilitates using bag of words functionality as code, designed for ease of use and flexible integration in various environments.
 
 ## What is Bag of Words (BoW)?
 The `bag of words` (`BoW`) model is a fundamental text representation technique in `natural language processing` (`NLP`). In this model, a text (such as a sentence or a document) is represented as an unordered collection of words, disregarding grammar and word order but keeping multiplicity. The key idea is to create a vocabulary of all the unique words in the text corpus and then represent each text by a vector of word frequencies or binary indicators. This vector indicates the presence or absence, or frequency, of each word from the vocabulary within the text. The `BoW` model is widely used for text classification tasks, including `sentiment analysis`, due to its simplicity and effectiveness in capturing word occurrences.
