@@ -47,7 +47,7 @@ jobs:
         uses: codecov/codecov-action@v5
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
-          slug: GopherML/neuralnetwork
+          slug: GopherML/bag
           name: coverage-${{ matrix.os }}
           files: ./coverage.out
           verbose: true
