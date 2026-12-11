@@ -25,9 +25,7 @@ func (c *Config) Validate() (err error) {
 
 	// Check to see if n-gram type is supported
 	switch c.NGramType {
-	case "word":
-	case "character":
-	case "":
+	case "word", "character":
 	default:
 		return fmt.Errorf("invalid ngram-type, <%s> is not supported", c.NGramType)
 	}

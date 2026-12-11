@@ -24,19 +24,16 @@ func main() {
 
 	if f, err = os.Open(a.trainingSetLocation); err != nil {
 		log.Fatalf("error opening training set: %v\n", err)
-		return
 	}
 
 	var t bag.TrainingSet
 	if err = yaml.NewDecoder(f).Decode(&t); err != nil {
 		log.Fatalf("error loading training set: %v\n", err)
-		return
 	}
 
 	a.interactivePrint("Training set loaded\n")
 	if a.b, err = bag.NewFromTrainingSet(t); err != nil {
 		log.Fatalf("error initializing from training set: %v\n", err)
-		return
 	}
 
 	a.interactivePrint("Model generated\n")
