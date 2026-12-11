@@ -17,8 +17,6 @@
 
 GopherML's pure-Go Bag-of-Words (`BoW`) and Naive Bayes text classification library and CLI, built around declarative "BoW-as-code" training sets.
 
-![Bag live classification demo](demo/demo.gif)
-
 ## Highlights
 
 - **Pure-Go Naive Bayes BoW classifier**: Fast, zero-CGo text classification using word or character n-gram frequency vocabularies and configurable Laplace smoothing.
@@ -27,6 +25,8 @@ GopherML's pure-Go Bag-of-Words (`BoW`) and Naive Bayes text classification libr
 - **Dual library & CLI workflow**: Embed `github.com/GopherML/bag` directly in Go services or pipe `stdin` into `bag-cli` so shell scripts and non-Go applications can consume the same training sets.
 
 **Scope & execution boundaries:** `bag` is an in-memory Naive Bayes n-gram frequency classifier and CLI—not a neural word-embedding runtime, transformer model, or networked inference daemon (for neural/LLM workloads, see `GopherML/neuralnetwork` and `GopherML/llama`). Because Bag-of-Words models score unordered n-gram occurrences within the configured `NGramSize` window, long-range syntax outside that window is intentionally ignored. Memory-mapped (`MMAP`) binary model persistence is tracked as a future goal; models currently initialize in memory from Go structs, incremental `Train` calls, or YAML training-set files.
+
+![Bag live classification demo](demo/demo.gif)
 
 ## Install
 
