@@ -11,13 +11,8 @@ func onLine() <-chan string {
 	s := bufio.NewScanner(os.Stdin)
 	lines := make(chan string)
 	go func() {
-		for {
-			if !s.Scan() {
-				return
-			}
-
-			input := string(s.Bytes())
-			lines <- input
+		for s.Scan() {
+			lines <- s.Text()
 		}
 	}()
 
